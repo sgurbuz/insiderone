@@ -10,7 +10,12 @@ withDefaults(
 </script>
 
 <template>
-  <component :is="as" class="card" :data-tone="tone" :data-padding="padding">
+  <component
+    :is="as"
+    class="card"
+    :data-tone="tone"
+    :data-padding="padding"
+  >
     <slot />
   </component>
 </template>

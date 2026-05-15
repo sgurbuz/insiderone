@@ -32,7 +32,11 @@ const hasRows = computed(() => props.rows.length > 0)
 </script>
 
 <template>
-  <div class="data-table" :data-density="density" :data-striped="striped || undefined">
+  <div
+    class="data-table"
+    :data-density="density"
+    :data-striped="striped || undefined"
+  >
     <table>
       <caption v-if="caption">
         {{ caption }}
@@ -52,14 +56,21 @@ const hasRows = computed(() => props.rows.length > 0)
         </tr>
       </thead>
       <tbody v-if="hasRows">
-        <tr v-for="row in rows" :key="String(row[rowKey])">
+        <tr
+          v-for="row in rows"
+          :key="String(row[rowKey])"
+        >
           <td
             v-for="col in columns"
             :key="col.key"
             :data-align="col.align ?? (col.numeric ? 'end' : 'start')"
             :data-numeric="col.numeric || undefined"
           >
-            <slot :name="`cell:${col.key}`" :row="row" :value="row[col.key]">
+            <slot
+              :name="`cell:${col.key}`"
+              :row="row"
+              :value="row[col.key]"
+            >
               {{ col.format ? col.format(row[col.key], row) : row[col.key] }}
             </slot>
           </td>

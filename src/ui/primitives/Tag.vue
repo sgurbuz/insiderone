@@ -9,7 +9,11 @@ withDefaults(
 </script>
 
 <template>
-  <span class="tag" :data-tone="tone" :data-size="size">
+  <span
+    class="tag"
+    :data-tone="tone"
+    :data-size="size"
+  >
     <slot />
   </span>
 </template>

@@ -3,7 +3,10 @@ withDefaults(defineProps<{ as?: string }>(), { as: 'span' })
 </script>
 
 <template>
-  <component :is="as" class="visually-hidden">
+  <component
+    :is="as"
+    class="visually-hidden"
+  >
     <slot />
   </component>
 </template>

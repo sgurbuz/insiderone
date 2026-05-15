@@ -19,7 +19,12 @@ watch(
 </script>
 
 <template>
-  <div role="status" :aria-live="politeness" aria-atomic="true" class="live-region">
+  <div
+    role="status"
+    :aria-live="politeness"
+    aria-atomic="true"
+    class="live-region"
+  >
     {{ visibleMessage }}
   </div>
 </template>
