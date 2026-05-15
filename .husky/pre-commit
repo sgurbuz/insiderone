@@ -1,0 +1,5 @@
+if [ -x .git/hooks/local-pre-commit ]; then
+  .git/hooks/local-pre-commit "$@" || exit 1
+fi
+
+npx lint-staged

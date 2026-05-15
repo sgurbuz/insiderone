@@ -1,0 +1,65 @@
+html {
+  font-family: var(--font-body);
+  font-size: var(--type-scale-base);
+  line-height: 1.55;
+  font-feature-settings: 'ss01', 'cv11';
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+h5,
+h6 {
+  font-family: var(--font-body);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.005em;
+}
+
+h1 {
+  font-size: var(--type-scale-3xl);
+}
+
+h2 {
+  font-size: var(--type-scale-2xl);
+}
+
+h3 {
+  font-size: var(--type-scale-xl);
+}
+
+h4 {
+  font-size: var(--type-scale-lg);
+}
+
+h5 {
+  font-size: var(--type-scale-md);
+}
+
+h6 {
+  font-size: var(--type-scale-base);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.numeric,
+[data-numeric] {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: 'tnum';
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--type-scale-xs);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}

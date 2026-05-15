@@ -1,0 +1,5 @@
+if [ -x .git/hooks/local-pre-push ]; then
+  .git/hooks/local-pre-push "$@" || exit 1
+fi
+
+npm run typecheck

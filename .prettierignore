@@ -1,0 +1,8 @@
+dist
+node_modules
+coverage
+playwright-report
+test-results
+.husky
+*.tsbuildinfo
+package-lock.json

@@ -1,0 +1,56 @@
+html {
+  background: var(--stage);
+  color: var(--ink-primary);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-block-size: 100dvh;
+  background:
+    radial-gradient(
+      ellipse at 8% -8%,
+      color-mix(in oklab, var(--brand) 12%, transparent),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 92% 108%,
+      color-mix(in oklab, var(--brand) 6%, transparent),
+      transparent 48%
+    ),
+    linear-gradient(to bottom, var(--stage), color-mix(in oklab, var(--stage) 92%, #000));
+  background-attachment: fixed;
+}
+
+a {
+  color: var(--signal);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+a:hover {
+  color: var(--signal-strong);
+}
+
+::selection {
+  background: color-mix(in oklab, var(--signal) 40%, transparent);
+  color: var(--ink-broadcast);
+}
+
+::-webkit-scrollbar {
+  inline-size: 10px;
+  block-size: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--divider-strong);
+  border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in oklab, var(--divider-strong) 60%, var(--ink-broadcast));
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}

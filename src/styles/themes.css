@@ -1,0 +1,8 @@
+@media (prefers-contrast: more) {
+  :root:not([data-contrast]) {
+    --ink-primary: #ffffff;
+    --ink-muted: #e2e2e2;
+    --divider: #ffffff;
+    --focus-ring: #ffffff;
+  }
+}
